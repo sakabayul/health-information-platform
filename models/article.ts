@@ -14,8 +14,8 @@ export interface Article {
   content: string;
   contentSections?: ArticleSection[];
   featuredImage: ImageAsset;
-  categoryId: string;
-  authorId: string;
+  categoryId?: string;
+  authorId?: string;
   reviewerId?: string;
   tags: string[];
   publishedAt: string;

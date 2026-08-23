@@ -26,7 +26,7 @@ export function ArticleCard({
   }).format(new Date(article.updatedAt));
 
   return (
-    <Card className="overflow-hidden border-border shadow-none">
+    <Card className="overflow-hidden pt-0 border-border shadow-none">
       <div className="relative h-32">
         <Image
           src={article.featuredImage.url}

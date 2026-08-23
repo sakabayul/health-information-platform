@@ -3,6 +3,8 @@ import { authors } from "@/data/authors";
 import { categories } from "@/data/categories";
 import { reviewers } from "@/data/reviewers";
 import type { Article } from "@/models/article";
+import { healthArticles } from "@/data/health";
+
 
 export interface ArticleDetail extends Article {
   category: (typeof categories)[number];
@@ -12,7 +14,7 @@ export interface ArticleDetail extends Article {
 }
 
 export async function getArticles(): Promise<Article[]> {
-  return articles.filter((article) => article.status === "published");
+  return [...articles, ...healthArticles].filter((article) => article.status === "published");
 }
 
 export async function getArticleBySlug(slug: string): Promise<Article | null> {

@@ -13,7 +13,6 @@ const exploreLinks = [
 const resourceLinks = [
   ["Health Tools", "/tools"],
   ["FAQ", "/faq"],
-  ["About", "/about"],
 ];
 
 const companyLinks = [

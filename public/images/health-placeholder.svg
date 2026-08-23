@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Health information illustration</title>
+  <desc id="desc">Abstract green illustration representing health and wellbeing.</desc>
+  <rect width="1200" height="500" fill="#dcefe8"/>
+  <circle cx="970" cy="80" r="220" fill="#a8d1c2"/>
+  <circle cx="180" cy="470" r="270" fill="#c7e4da"/>
+  <path d="M600 390c-92-96-180-154-180-248 0-62 48-112 108-112 36 0 58 17 72 43 14-26 36-43 72-43 60 0 108 50 108 112 0 94-88 152-180 248Z" fill="#2c8b73"/>
+</svg>

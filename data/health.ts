@@ -19,22 +19,23 @@ export const healthCategories: HealthCategory[] = [
 ];
 
 const articleSeeds = [
-  ["Mengenali tanda tubuh membutuhkan istirahat", "tanda-tubuh-butuh-istirahat", "Gaya Hidup"],
-  ["Cara membangun pola makan yang seimbang", "pola-makan-seimbang", "Nutrisi"],
-  ["Mengapa tidur berpengaruh pada kesehatan", "tidur-dan-kesehatan", "Gaya Hidup"],
-  ["Langkah sederhana untuk mengelola stres harian", "mengelola-stres-harian", "Kesehatan Mental"],
-  ["Peran serat untuk kesehatan pencernaan", "serat-untuk-pencernaan", "Nutrisi"],
-  ["Kebiasaan yang mendukung kesehatan jantung", "kebiasaan-baik-jantung", "Gaya Hidup"],
+  ["Mengenali tanda tubuh membutuhkan istirahat", "tanda-tubuh-butuh-istirahat", "Gaya Hidup", "author-001"],
+  ["Cara membangun pola makan yang seimbang", "pola-makan-seimbang", "Nutrisi", "author-002"],
+  ["Mengapa tidur berpengaruh pada kesehatan", "tidur-dan-kesehatan", "Gaya Hidup", "author-003"],
+  ["Langkah sederhana untuk mengelola stres harian", "mengelola-stres-harian", "Kesehatan Mental", "author-001"],
+  ["Peran serat untuk kesehatan pencernaan", "serat-untuk-pencernaan", "Nutrisi", "author-002"],
+  ["Kebiasaan yang mendukung kesehatan jantung", "kebiasaan-baik-jantung", "Gaya Hidup", "author-003"],
 ] as const;
 
-export const healthArticles: Article[] = articleSeeds.map(([title, slug, category], index) => ({
+export const healthArticles: Article[] = articleSeeds.map(([title, slug, category, authorId], index) => ({
   id: `health-article-${String(index + 1).padStart(3, "0")}`,
   slug,
   title,
   excerpt: `Informasi umum tentang ${title.toLowerCase()} untuk membantu memahami kesehatan sehari-hari.`,
   content: `Artikel ini membahas ${title.toLowerCase()} dengan bahasa yang mudah dipahami.`,
   featuredImage: image(title),
-  categoryId: healthCategories.find((item) => item.name === category)?.id,
+  categoryId: healthCategories.find((item) => item.name === category)?.id || "",
+  authorId,
   tags: [category.toLowerCase(), "kesehatan"],
   publishedAt: "2026-08-10",
   updatedAt: "2026-08-10",
